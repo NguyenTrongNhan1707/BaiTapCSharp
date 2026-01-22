@@ -1,0 +1,8 @@
+C:\LTC#\BaiTap1\BaiTap1\bin\Debug\BaiTap1.exe.config
+C:\LTC#\BaiTap1\BaiTap1\bin\Debug\BaiTap1.exe
+C:\LTC#\BaiTap1\BaiTap1\bin\Debug\BaiTap1.pdb
+C:\LTC#\BaiTap1\BaiTap1\obj\Debug\BaiTap1.csproj.AssemblyReference.cache
+C:\LTC#\BaiTap1\BaiTap1\obj\Debug\BaiTap1.csproj.CoreCompileInputs.cache
+C:\LTC#\BaiTap1\BaiTap1\obj\Debug\BaiTap1.exe
+C:\LTC#\BaiTap1\BaiTap1\obj\Debug\BaiTap1.pdb
+C:\LTC#\BaiTap1\BaiTap1\obj\Debug\BaiTap1.exe.config

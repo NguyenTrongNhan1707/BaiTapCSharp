@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BaiTap1
+{
+    internal class BaiTapDauTien
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hí anh em!");
+        }
+    }
+}
